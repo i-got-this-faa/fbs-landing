@@ -1,3 +1,7 @@
+# ⚠️ Moved
+
+This repository has moved to the FBS monorepo: https://github.com/i-got-this-faa/fbs (folder `fbs-landing/`). This repo is archived and read-only.
+
 # Astro Starter Kit: Minimal
 
 ```sh
